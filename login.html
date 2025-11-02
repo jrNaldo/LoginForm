@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formulario</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,8 +13,10 @@
         <label for="iemail">Email: </label>
         <input type="text" name="email" id="iemail" required>
 
-        <label for="isenha">Senha: </label>
-        <input type="password" name="senha" id="isenha" required>
+        <label for="isenha" class="senha">Senha: 
+            <input type="password" name="senha" id="isenha" required>
+            <span id="passwordIcon" class="fa fa-eye-slash"></span>
+        </label>
 
         
         <input type="submit" name="submit" id="isubmit" value="Enviar">
@@ -24,7 +27,7 @@
         <p id="descricaoError"><span>Error: </span></p>
         <button id="closeBtn" class="btn">Fechar</button>
     </dialog>
+    <script src="mostrarSenha.js"></script>
     <script src="login.js"></script>
-
 </body>
 </html>

@@ -1,4 +1,3 @@
-// const { jsx } = require("react/jsx-runtime");
 (function(){
     const apiUrl = `https://68fa0287ef8b2e621e7e6f61.mockapi.io/api/v1/usuarios`
     const submit = document.getElementById("isubmit")
@@ -54,7 +53,7 @@
             return false
         }
         if(![...especiais].some(s => usuario.senha.includes(s))){
-            mostrarErro("Deve conter ao menos um caractere especial")
+            mostrarErro("A senha deve conter ao menos um caractere especial")
             return false
         }
         return true

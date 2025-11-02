@@ -109,3 +109,16 @@ h3{
     font-family: sans-serif;
     text-align: center;
 }
+
+.senha{
+    position: relative;
+}
+
+#passwordIcon{
+    position: absolute;
+    color: black;
+    margin-left: auto;
+    top: 1.65rem;
+    left: 16rem;
+    cursor: pointer;
+}
