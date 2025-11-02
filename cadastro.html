@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form class="formContainer" method="post">
+        <legend>Cadastro</legend>
+
+        <label for="inome">Nome: </label>
+        <input type="text" name="nome" id="inome" required>
+
+        <label for="iemail">Email: </label>
+        <input type="text" name="email" id="iemail" required>
+
+        <label for="isenha">Senha: </label>
+        <input type="password" name="senha" id="isenha" required>
+
+        <input type="submit" name="submit" id="isubmit" value="Enviar">
+
+        <a href="login.html" class="btn">Fazer Login</a>
+    </form>
+    <dialog id="errorModal">
+        <h3>Error</h3>
+        <p id="descricaoError"></p>
+        <button id="closeBtn" >Fechar</button>
+    </dialog>
+
+    <script src="cadastro.js"></script>
+</body>
+</html>
